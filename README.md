@@ -13,6 +13,9 @@ Download **`Michibiki_x.y.z_x64-setup.exe`** from the [latest release](https://g
 
 Michibiki propose ensuite ses mises à jour tout seul. / Michibiki then offers its updates on its own.
 
+Avec une carte NVIDIA, un second petit programme démarre avec Windows : il indique quels programmes et quels modèles d'IA occupent la carte, à Michibiki et sur ton PC seulement. Il part à la désinstallation.
+With an NVIDIA card, a second small program starts with Windows: it tells Michibiki which programs and AI models are on the card, on your PC only. Uninstalling removes it.
+
 ---
 
 *Créé par The Ermite, assisté par Takumi (IA). Texte généré par IA.*
